@@ -1181,7 +1181,7 @@ $("langSel").value=S.lang;applyStatic();
 
 // ===== cloud sync: Firebase Auth (Google) + Firestore, one JSON document per user =====
 // Paste your Firebase web config here (Firebase console > Project settings > Your apps). It is not a secret; the Firestore rules protect the data.
-const FB_CONFIG={apiKey:"AIzaSyAHKKH5tNyPv1Kh2JFZJqpNrfbVt_P7a_U",authDomain:"harleyunder25.firebaseapp.com",projectId:"harleyunder25",storageBucket:"harleyunder25.firebasestorage.app",messagingSenderId:"925776101812",appId:"1:925776101812:web:cb6077a6f582f695b0b2e1"};
+const FB_CONFIG={apiKey:"AIzaSyAXwiGxF6rDtUkM5bJ9ZGqW3E5fH1aMook",authDomain:"savingsthuers.firebaseapp.com",projectId:"savingsthuers",storageBucket:"savingsthuers.firebasestorage.app",messagingSenderId:"1076679902937",appId:"1:1076679902937:web:7d021ef69ed4809bea20c8"};
 const FBU="https://www.gstatic.com/firebasejs/13.1.0/";
 const fb={on:!!(FB_CONFIG.apiKey&&FB_CONFIG.projectId),user:null,m:null,db:null,auth:null,ref:null,unsub:null,t:null,sent:"",last:0,err:0,rec:null};
 const fbBody=()=>{const c={...S};delete c.pin;delete c.pinH;delete c.salt;delete c.mod;return JSON.stringify(c)};
